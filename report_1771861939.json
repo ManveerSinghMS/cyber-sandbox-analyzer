@@ -1,0 +1,29 @@
+{
+    "timestamp": "2026-02-23 16:52:19",
+    "target_url": "wikipedia.org",
+    "virus_total_stats": {
+        "malicious": 0,
+        "suspicious": 0,
+        "undetected": 27,
+        "harmless": 67,
+        "timeout": 0
+    },
+    "abuse_ipdb_stats": {
+        "ipAddress": "185.15.58.224",
+        "isPublic": true,
+        "ipVersion": 4,
+        "isWhitelisted": false,
+        "abuseConfidenceScore": 0,
+        "countryCode": "FR",
+        "usageType": "Data Center/Web Hosting/Transit",
+        "isp": "Wikimedia Foundation, Inc.",
+        "domain": "wikimedia.org",
+        "hostnames": [
+            "text-lb.drmrs.wikimedia.org"
+        ],
+        "isTor": false,
+        "totalReports": 0,
+        "numDistinctUsers": 0,
+        "lastReportedAt": "2025-10-01T13:08:45+00:00"
+    }
+}
