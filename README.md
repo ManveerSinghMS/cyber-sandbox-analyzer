@@ -13,5 +13,3 @@ An automated URL and IP Intelligence tool designed to speed up the initial phase
 3. Install dependencies: `pip install -r requirements.txt`.
 4. Run: `python analyzer.py`.
 
-## 🎓 Academic Context
-Built as a demonstration of **API Integration, Data Correlation, and Defensive Automation** for my Master's in Cybersecurity application.
